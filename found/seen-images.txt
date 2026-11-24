@@ -198,3 +198,9 @@ https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Another_Fagoting_Stitch
 https://upload.wikimedia.org/wikipedia/commons/9/9a/Anotahwindow1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 https://i.ebayimg.com/images/g/3EwAAeSwrGRqEegs/s-l800.jpg
 https://i.ebayimg.com/images/g/j6QAAeSwzrJq190n/s-l800.jpg
+https://www.artic.edu/iiif/2/abf4b078-b26b-e69c-d689-8aab2d5fa075/full/843,/0/default.jpg
+https://framemark.vam.ac.uk/collections/2022NE8925/full/!800,800/0/default.jpg
+https://iiif.wellcomecollection.org/image/V0047277/full/!800,800/0/default.jpg
+https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Elektrischer_Radierapparat_Rattvit.jpg/960px-Elektrischer_Radierapparat_Rattvit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+https://i.ebayimg.com/images/g/7XoAAeSwcqdqRs7M/s-l800.jpg
+https://i.ebayimg.com/images/g/x-YAAeSwuutpZFyo/s-l800.jpg
