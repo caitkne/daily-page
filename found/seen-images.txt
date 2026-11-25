@@ -204,3 +204,10 @@ https://iiif.wellcomecollection.org/image/V0047277/full/!800,800/0/default.jpg
 https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Elektrischer_Radierapparat_Rattvit.jpg/960px-Elektrischer_Radierapparat_Rattvit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 https://i.ebayimg.com/images/g/7XoAAeSwcqdqRs7M/s-l800.jpg
 https://i.ebayimg.com/images/g/x-YAAeSwuutpZFyo/s-l800.jpg
+https://www.artic.edu/iiif/2/4a5a93df-ab78-d1b0-6efd-186e3a9f523e/full/843,/0/default.jpg
+https://framemark.vam.ac.uk/collections/2006AP4600/full/!800,800/0/default.jpg
+https://iiif.wellcomecollection.org/image/b15752173_0001.jp2/full/!800,800/0/default.jpg
+https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Blouse%2C_woman%27s_%28AM_1999.19.8-1%29.jpg/960px-Blouse%2C_woman%27s_%28AM_1999.19.8-1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+https://upload.wikimedia.org/wikipedia/commons/5/53/COLLECTIE_TROPENMUSEUM_Baboes_en_kinderen_tijdens_de_viering_van_de_eerste_verjaardag_van_Beppie_Landzaad_Pematangsiantar_TMnr_60021763.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+https://i.ebayimg.com/images/g/OycAAeSwmIRqs9uX/s-l800.jpg
+https://i.ebayimg.com/images/g/16gAAeSw24RqYTD4/s-l800.jpg
