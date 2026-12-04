@@ -266,3 +266,10 @@ https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Ibm_token-ring_pin_butt
 https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Andrew_Branch_2016-12-26_%28Unsplash%29.jpg/960px-Andrew_Branch_2016-12-26_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 https://i.ebayimg.com/images/g/cAUAAOSww6RmjW~W/s-l800.jpg
 https://i.ebayimg.com/images/g/wPUAAeSweENq5OtJ/s-l800.jpg
+https://www.artic.edu/iiif/2/613db21a-2374-30b4-3b2a-1fc1ee4b3795/full/843,/0/default.jpg
+https://framemark.vam.ac.uk/collections/2011ET7287/full/!800,800/0/default.jpg
+https://iiif.wellcomecollection.org/image/L0019383/full/!800,800/0/default.jpg
+https://upload.wikimedia.org/wikipedia/commons/c/c2/Lenticular-Stereogram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Art_Nouveau_business_and_residential_building._Copper_facade_%28partly%29_and_lion_heads._Monument_ID_452_-_Budapest%2C_5th._district._De%C3%A1k_Ferenc_St.%2C_17.JPG/960px-Art_Nouveau_business_and_residential_building._Copper_facade_%28partly%29_and_lion_heads._Monument_ID_452_-_Budapest%2C_5th._district._De%C3%A1k_Ferenc_St.%2C_17.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+https://i.ebayimg.com/images/g/ioYAAeSwm5Nq1IfX/s-l800.jpg
+https://i.ebayimg.com/images/g/LwUAAeSwjhxquEdP/s-l800.jpg
