@@ -280,3 +280,10 @@ https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Clothing_illustration_d
 https://upload.wikimedia.org/wikipedia/commons/d/db/Captura_de_pantalla_2021-12-26_a_las_16.22.08.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 https://i.ebayimg.com/images/g/UWQAAeSwS8tqj0Vk/s-l800.jpg
 https://i.ebayimg.com/images/g/jesAAeSwMtBqLJTR/s-l800.jpg
+https://www.artic.edu/iiif/2/d7df2633-3b40-f570-c906-211503a37cde/full/843,/0/default.jpg
+https://framemark.vam.ac.uk/collections/2019LY9353/full/!800,800/0/default.jpg
+https://iiif.wellcomecollection.org/image/L0074938/full/!800,800/0/default.jpg
+https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/A_woman_cuts_out_sections_of_material_from_a_large_piece_of_curtain_or_other_such_fabric%2C_using_paper_patterns_as_a_guide%2C_1942._D11594.jpg/960px-A_woman_cuts_out_sections_of_material_from_a_large_piece_of_curtain_or_other_such_fabric%2C_using_paper_patterns_as_a_guide%2C_1942._D11594.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Denver_doll_museum_018.JPG/960px-Denver_doll_museum_018.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+https://i.ebayimg.com/images/g/M4UAAeSwPLdpZ~OD/s-l800.jpg
+https://i.ebayimg.com/images/g/3EgAAeSwNRJqiJvn/s-l800.jpg
