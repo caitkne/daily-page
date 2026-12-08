@@ -287,3 +287,10 @@ https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/A_woman_cuts_out_sectio
 https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Denver_doll_museum_018.JPG/960px-Denver_doll_museum_018.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 https://i.ebayimg.com/images/g/M4UAAeSwPLdpZ~OD/s-l800.jpg
 https://i.ebayimg.com/images/g/3EgAAeSwNRJqiJvn/s-l800.jpg
+https://www.artic.edu/iiif/2/8cb1f867-9b6e-c065-f9fd-27273212c050/full/843,/0/default.jpg
+https://framemark.vam.ac.uk/collections/2006AE6663/full/!800,800/0/default.jpg
+https://iiif.wellcomecollection.org/image/V0050585/full/!800,800/0/default.jpg
+https://upload.wikimedia.org/wikipedia/commons/0/0e/Artist_rendering_of_exterior_of_the_Rhodes_Department_Store%2C_2nd_Ave_and_Union_St%2C_Seattle%2C_ca_1925_%28SEATTLE_3255%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Autumn_Leaves_-_Miniature_02_20251104.jpg/960px-Autumn_Leaves_-_Miniature_02_20251104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+https://i.ebayimg.com/images/g/hyYAAeSwdzJq4iUl/s-l800.jpg
+https://i.ebayimg.com/images/g/WUkAAeSwaPtqyEZc/s-l800.jpg
