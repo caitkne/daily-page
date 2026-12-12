@@ -314,3 +314,10 @@ https://iiif.wellcomecollection.org/image/B20448491_0001.JP2/full/!800,800/0/def
 https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/C3stoc_Sticker_Exchange_at_36C3.jpg/960px-C3stoc_Sticker_Exchange_at_36C3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 https://i.ebayimg.com/images/g/Mw0AAOSwjbRm4HtF/s-l800.jpg
 https://i.ebayimg.com/images/g/WtgAAeSwZ0VpdBvq/s-l800.jpg
+https://www.artic.edu/iiif/2/9b47b40d-27b8-b9a3-92dd-326677724b07/full/843,/0/default.jpg
+https://framemark.vam.ac.uk/collections/2012FF7060/full/!800,800/0/default.jpg
+https://iiif.wellcomecollection.org/image/L0003551/full/!800,800/0/default.jpg
+https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/A_la_promenade2._Vintage_paper_doll._No_known_copyright_restrictions_because_the_artist_or_illustrator_is_unlisted%2C_anonymous_or_unknown.jpg/960px-A_la_promenade2._Vintage_paper_doll._No_known_copyright_restrictions_because_the_artist_or_illustrator_is_unlisted%2C_anonymous_or_unknown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/2021-05_Shopping_Queen_Label_bei_Elvie_%26_Ignaz.jpg/960px-2021-05_Shopping_Queen_Label_bei_Elvie_%26_Ignaz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+https://i.ebayimg.com/images/g/GDoAAeSw2SRqfh-F/s-l800.jpg
+https://i.ebayimg.com/images/g/C7AAAeSwtJ1pmxBk/s-l800.jpg
