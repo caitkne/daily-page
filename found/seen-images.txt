@@ -328,3 +328,10 @@ https://upload.wikimedia.org/wikipedia/commons/9/91/Camionsitoblublu.png?utm_sou
 https://upload.wikimedia.org/wikipedia/commons/7/74/Clarks_Greensboro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 https://i.ebayimg.com/images/g/PRYAAeSwajhqKWc4/s-l800.jpg
 https://i.ebayimg.com/images/g/y18AAeSwtHtrHX9j/s-l800.jpg
+https://www.artic.edu/iiif/2/47fd1564-93f5-f30b-7786-013421133b4a/full/843,/0/default.jpg
+https://framemark.vam.ac.uk/collections/2006AP3266/full/!800,800/0/default.jpg
+https://iiif.wellcomecollection.org/image/V0041290/full/!800,800/0/default.jpg
+https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Denver_doll_museum_049.JPG/960px-Denver_doll_museum_049.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Ballerina_and_Bloomer_Girls_%28Prima_Donna%29_Paper_Dolls_MET_DP849910.jpg/960px-Ballerina_and_Bloomer_Girls_%28Prima_Donna%29_Paper_Dolls_MET_DP849910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+https://i.ebayimg.com/images/g/tvMAAeSwBL5rBFRm/s-l800.jpg
+https://i.ebayimg.com/images/g/~BcAAeSw0Kxqe9Qo/s-l800.jpg
