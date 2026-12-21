@@ -383,3 +383,10 @@ https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2014-03-23-Gul_er_ved_a
 https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Denver_doll_museum_050.JPG/960px-Denver_doll_museum_050.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 https://i.ebayimg.com/images/g/HXoAAeSwrhJq-KnD/s-l800.jpg
 https://i.ebayimg.com/images/g/gx4AAeSwWSBrIkoz/s-l800.jpg
+https://www.artic.edu/iiif/2/24f95cb3-6020-6476-806e-dfd00e9c4369/full/843,/0/default.jpg
+https://framemark.vam.ac.uk/collections/2016JF2932/full/!800,800/0/default.jpg
+https://iiif.wellcomecollection.org/image/b15378676_EPH_1_25_0014.jp2/full/!800,800/0/default.jpg
+https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/120261120_Frankfurt_Gen_Z_regelt_140013886_HDR.jpg/960px-120261120_Frankfurt_Gen_Z_regelt_140013886_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Department_Store_Ukulele_Ad.jpg/960px-Department_Store_Ukulele_Ad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+https://i.ebayimg.com/images/g/dgMAAOSwmWxl2oCk/s-l800.jpg
+https://i.ebayimg.com/images/g/xKsAAeSwbbBpZGt5/s-l800.jpg
