@@ -390,3 +390,10 @@ https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/120261120_Frankfurt_Gen
 https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Department_Store_Ukulele_Ad.jpg/960px-Department_Store_Ukulele_Ad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 https://i.ebayimg.com/images/g/dgMAAOSwmWxl2oCk/s-l800.jpg
 https://i.ebayimg.com/images/g/xKsAAeSwbbBpZGt5/s-l800.jpg
+https://www.artic.edu/iiif/2/719432f2-b6c0-3c78-c53f-8c4efd16ba11/full/843,/0/default.jpg
+https://framemark.vam.ac.uk/collections/2019LR3393/full/!800,800/0/default.jpg
+https://iiif.wellcomecollection.org/image/A0000753/full/!800,800/0/default.jpg
+https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/C030116_%2824188596352%29.jpg/960px-C030116_%2824188596352%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/BedfordMuseumDollsRoom.JPG/960px-BedfordMuseumDollsRoom.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+https://i.ebayimg.com/images/g/xGYAAeSwYqBrKuAE/s-l800.jpg
+https://i.ebayimg.com/images/g/WSAAAeSw~8JqgkNS/s-l800.jpg
