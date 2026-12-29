@@ -437,3 +437,9 @@ https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Art_in_dress_%281922%29
 https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Baby_tattle_toy.jpg/960px-Baby_tattle_toy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 https://i.ebayimg.com/images/g/tTYAAeSw2Cpp87lM/s-l800.jpg
 https://i.ebayimg.com/images/g/HIwAAeSwIcFq53AF/s-l800.jpg
+https://www.artic.edu/iiif/2/67f10695-cb9d-f716-9cd0-902217ebb317/full/843,/0/default.jpg
+https://framemark.vam.ac.uk/collections/2017JY8486/full/!800,800/0/default.jpg
+https://iiif.wellcomecollection.org/image/L0042499/full/!800,800/0/default.jpg
+https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Denver_doll_museum_017.JPG/960px-Denver_doll_museum_017.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+https://i.ebayimg.com/images/g/e74AAeSwiEJq52hM/s-l800.jpg
+https://i.ebayimg.com/images/g/y3gAAeSwzylq89kk/s-l800.jpg
