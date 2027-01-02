@@ -464,3 +464,10 @@ https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/University_of_Texas_at_
 https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Bardelaeremuseum_stempel.jpg/960px-Bardelaeremuseum_stempel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 https://i.ebayimg.com/images/g/fFsAAeSwGAhqt-f-/s-l800.jpg
 https://i.ebayimg.com/images/g/pzYAAeSw3TxqrqCG/s-l800.jpg
+https://www.artic.edu/iiif/2/e4e6192b-0089-561c-267d-01161a19a51b/full/843,/0/default.jpg
+https://framemark.vam.ac.uk/collections/2026PM0223/full/!800,800/0/default.jpg
+https://iiif.wellcomecollection.org/image/L0074927/full/!800,800/0/default.jpg
+https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/HK_WC_%E7%81%A3%E4%BB%94_Wan_Chai_%E9%A6%99%E6%B8%AF%E6%BC%94%E8%97%9D%E5%AD%B8%E9%99%A2_HKAPA_%E9%96%8B%E6%94%BE%E6%97%A5_Open_Day_%E8%8A%AD%E8%95%BE%E8%88%9E_ballet_%E8%88%9E%E9%9E%8B_dance_shoes_Sunday_March_2023_Px3_03.jpg/960px-HK_WC_%E7%81%A3%E4%BB%94_Wan_Chai_%E9%A6%99%E6%B8%AF%E6%BC%94%E8%97%9D%E5%AD%B8%E9%99%A2_HKAPA_%E9%96%8B%E6%94%BE%E6%97%A5_Open_Day_%E8%8A%AD%E8%95%BE%E8%88%9E_ballet_%E8%88%9E%E9%9E%8B_dance_shoes_Sunday_March_2023_Px3_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+https://upload.wikimedia.org/wikipedia/commons/3/3e/COLLECTIE_TROPENMUSEUM_De_broers_Henk_en_Hans_Japing_met_een_meisje_en_baboes_in_de_tuin_Olehleh_TMnr_10027963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+https://i.ebayimg.com/images/g/AEcAAeSwvZdo4c6A/s-l800.jpg
+https://i.ebayimg.com/images/g/sOoAAeSwQGhqeJ6o/s-l800.jpg
